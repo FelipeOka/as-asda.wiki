@@ -15,3 +15,5 @@ ba
 '> 2. [Diagrama de casos de uso](https://github.com/FelipeOka/Sistema-de-Judocas/wiki/Diagrama-de-Casos-de-Uso)<br>
 '> 3. [Diagrama de domínio](https://github.com/FelipeOka/Sistema-de-Judocas/wiki/Diagrama-de-Dominio)<br>
 ## Testes:
+### Teste 1:
+> 1. [Teste 1](https://github.com/FelipeOka/as-asda/wiki/Teste)<br>
